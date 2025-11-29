@@ -1,0 +1,41 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build results
+bin/
+obj/
+
+# Rider
+.idea/
+
+# DotNet
+*.dotCover
+*.ncrunch*
+*.dotSettings.user
+
+# ASP.NET Core secrets
+secrets.json
+
+# Logs
+*.log
+
+# npm packages (if using frontend)
+node_modules/
+
+# Publish output
+publish/
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userprefs
+
+# NuGet
+*.nupkg
+*.snupkg
+.nuget/
